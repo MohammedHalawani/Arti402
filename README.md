@@ -25,4 +25,4 @@ This lab builds deep learning skills from the ground up — starting with neural
  
 - Kinsley, H. & Kukieła, D. — *Neural Networks from Scratch in Python*
 
----
+----
